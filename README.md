@@ -6,7 +6,7 @@
 
 ---
 
-For the past 16 years, `alastor1729` has been a Senior Backend Engineer (mainly in the Scala && Python programming ecosystem) and Senior Data Platform Engineer.
+U.S. Citizen, U.S. Air Force Veteran, and hands-on Data Platform Engineer with 14+ years of production software and data engineering experience (7+ years specializing in AWS and Azure Databricks). Proven track record architecting and operating governed enterprise lakehouses across Bronze, Silver, and Gold medallion layers—building reusable config-driven ingestion engines, enforcing Unity Catalog security and PII/compliance controls, and scaling CI/CD and IaC automation across dev-to-prod environments. Deep experience handling sensitive and regulated datasets across U.S. Army defense systems, Healthcare (HIPAA), Insurance (NAIC), Gaming/ERP Finance, and FinTech, partnering closely with Analytics, Data Science, and domain teams to establish durable platform standards.
 
 <br>
 
