@@ -14,18 +14,18 @@ U.S. Citizen, U.S. Air Force Veteran, and hands-on Data Platform Engineer with 1
 
 Overall, `alastor1729 (R.W.)` has:
 
-- 10 Years and 3 Month of Professional `Scala 2.12 experience:`
+- 10 Years and 4 Month of Professional `Scala 2.12 experience:`
   - 24 months of Cats / FP Cats Effect / FS2 / http4s / doobie JDBC layer;
   - 26 months of Lightbend-Akka-Actors-toolkit-library;
-  - 73 months of Apache Spark Scala-delvelopment-experience (Spark version 3.5.0)
+  - 74 months of Apache Spark Scala-development-experience (mainly Spark version 3.5.0)
 
 <br>
 <br>
 
-- 8 Years and 1 Month of Python / PySpark work experience;
+- 7 Years and 9 Month of Python / PySpark work experience;
 - 7 Years and 4 Months of SBT experience with SDKMAN-CLI-tool;
 - 6 Years and 5 Month of Professional Apache Maven experience;
-- 4 Years and 6 Months of Professional Java 6 / 8 experience.
+- 4 Years and 6 Months of Professional Java 6 && Java 8 experience.
 
 <br>
 <br>
@@ -58,6 +58,7 @@ Overall, `alastor1729 (R.W.)` has:
 - 7 years of Databricks Data Engineering (with Spark UI) experience:
   - 4 years of AWS Databricks experience;
   - 3 years of Azure Databricks experience (with Databricks-Unity-Catalog Training).
+  - Within Year 2026... at least 9 months of both `Terraform Cloud and Databricks-Unity-Catalog` work experience.
 
 <br>
 <br>
