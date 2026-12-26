@@ -30,20 +30,20 @@ Overall, `alastor1729 (R.W.)` has:
 <br>
 <br>
 
-- 16 years of Linux OS && MacOS experience.
-- 16 years of Professional Git / GitHub Enterprise / PR Reviews.
-- 16 years of working within the Agile / Scrum / Kanban environments.
+- 15 years of Linux OS && MacOS experience.
+- 15 years of Professional Git / GitHub Enterprise / PR Reviews.
+- 15 years of working within the Agile / Scrum / Kanban environments.
 
 <br>
 
-- 16 years of working with RDBMS (specifically PostgreSQL, MySQL, Oracle Database, Apache Spark SQL, Microsoft SQL Server, T-SQL, SQLite).
-- 16 years of Bash Script / Shell Script work experience.
-- 16 years of Professional JSON && CSV experience.
-- 16 years of RESTful APIs design & development experience.
+- 15 years of working with RDBMS (specifically PostgreSQL, MySQL, Oracle Database, Apache Spark SQL, Microsoft SQL Server, T-SQL, SQLite).
+- 15 years of Bash Script / Shell Script work experience.
+- 15 years of Professional JSON && CSV experience.
+- 15 years of RESTful APIs design & development experience.
 
 <br>
 
-- 15 years of AWS && Azure cloud-based-infrastructure experience:
+- 14 years of AWS && Azure cloud-based-infrastructure experience:
   - Azure SQL-Managed-Instances;
   - Azure Data Lake Storage Gen2 `(ADLS Gen2);`
   - Azure Cosmos DB && Azure Storage Explorer && Delta Lake.   
@@ -51,7 +51,7 @@ Overall, `alastor1729 (R.W.)` has:
 <br>
 <br>
 
-- 14 years of distributed-system-design, CI/CD principle, and microservices architecture experience within different US E-commerce Ecosystems.
+- 12 years of distributed-system-design, CI/CD principle, and microservices architecture experience within different US E-commerce Ecosystems.
 
 <br>
 
